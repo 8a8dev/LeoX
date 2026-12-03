@@ -1,0 +1,8 @@
+target/
+__pycache__/
+*.pyc
+*.log
+*.etl
+*.ngfx-gputrace
+*.dxil
+*.cdxil

@@ -1,0 +1,36 @@
+[package]
+name = "leox"
+description = "Command-line front end: inspect, census, convert, run."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+leox-core.workspace = true
+leox-pe.workspace = true
+leox-loader.workspace = true
+leox-hle.workspace = true
+leox-shader = { workspace = true, features = ["host"] }
+leox-game.workspace = true
+leox-formats.workspace = true
+anyhow.workspace = true
+blake3.workspace = true
+memchr.workspace = true
+clap.workspace = true
+walkdir.workspace = true
+
+[features]
+# Debug-level logs and the debugging switches (frame capture, stack dumps,
+# the host debug layer, scripted keys). Off in a plain release build.
+mimalloc-diag = ["leox-hle/mimalloc-diag"]
+diagnostics = [
+    "leox-core/diagnostics",
+    "leox-hle/diagnostics",
+    "leox-loader/diagnostics",
+    "leox-shader/diagnostics",
+]
+
+[lints]
+workspace = true

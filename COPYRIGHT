@@ -1,0 +1,24 @@
+LeoX
+Copyright (C) 2026 the LeoX authors (https://8a8.dev)
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option)
+any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for more
+details. A copy is in source/LICENSE.
+
+Portions of this work are copyright their respective original authors and
+are used under the GNU General Public License, version 3 or later. This
+version was modified by the LeoX authors in 2026.
+
+Third-party code under the MIT license keeps its notices in the files it
+covers:
+  - source/crates/leox-formats/src/texture.rs   (Advanced Micro Devices, Inc., addrlib)
+  - source/crates/leox-shader/src/gfx10/opcodes.rs (Valve Corporation, Mesa)
+  - source/docs/bcpack-third-party.md            (BCPack constants and scheduler)
+
+No game, console firmware, keys or other proprietary content is included.
